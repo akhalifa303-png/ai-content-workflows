@@ -1,2 +1,1 @@
-# ai-content-workflows
-اكتب Open-source prompts and workflows for AI-powered
+# ai-content-workflows Open-source prompts and workflows for AI-powered
